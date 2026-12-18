@@ -1,0 +1,29 @@
+a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo, .nsfw {
+    height: 20px
+}
+
+.profile_icon {
+    height: 200px;
+}
+
+.underline a {
+    text-decoration: underline;
+}
+
+.seal_credit, .bio_credit {
+    font-size: 11px;
+}
+
+.welcome1 {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.welcome2 {
+    font-size: 15px;
+}
